@@ -21,7 +21,7 @@ export default function Hero() {
       {/* Content */}
       <div className="relative z-10 mx-auto max-w-3xl px-6 text-center text-white">
         <h1 className="font-display text-5xl md:text-7xl">
-          L'eleganza di un momento unico.
+          Eleganza di un momento unico.
         </h1>
 
         <Link
@@ -33,11 +33,11 @@ export default function Hero() {
       </div>
 
       {/* Scroll indicator */}
-      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 text-white">
+      {/*<div className="absolute bottom-8 left-1/2 -translate-x-1/2 text-white">
         <span className="text-[10px] tracking-[0.25em]">
           SCROLL
         </span>
-      </div>
+      </div>*/}
 
     </section>
   );

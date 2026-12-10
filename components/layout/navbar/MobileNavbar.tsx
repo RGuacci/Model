@@ -43,7 +43,7 @@ export default function MobileNavbar() {
       {/* Menu overlay */}
       <div
         aria-hidden={!isOpen}
-        className={`fixed inset-0 z-[100] transition-opacity duration-300 ${
+        className={`fixed inset-0 z-100 transition-opacity duration-300 ${
           isOpen
             ? "pointer-events-auto opacity-100"
             : "pointer-events-none opacity-0"
