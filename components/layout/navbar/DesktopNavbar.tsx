@@ -10,23 +10,22 @@ const navLinks = [
 
 export default function DesktopNavbar() {
   return (
-    <header className="absolute top-0 left-0 z-50 w-full px-8 py-6 text-expresso">
+    <div className="hidden md:flex flex-col items-center">
       {/* Brand */}
-      <div className="flex flex-col items-center">
-        <Link
-          href="/"
-          className="font-display text-4xl tracking-[0.12em]"
-        >
+      <Link href="/" className="text-center">
+        <span className="block font-display text-4xl tracking-[0.12em]">
           MODEL
-        </Link>
-
-        <span className="mt-1 text-[10px] tracking-[0.3em]">
+        </span>
+        <span className="mt-1 block text-[10px] tracking-[0.3em]">
           SPOSI · ATELIER
         </span>
-      </div>
+      </Link>
 
       {/* Navigation */}
-      <nav className="mt-7 flex items-center justify-center gap-10">
+      <nav
+        aria-label="Navigazione principale"
+        className="mt-7 flex items-center justify-center gap-10"
+      >
         {navLinks.map((link) => (
           <Link
             key={link.href}
@@ -37,6 +36,6 @@ export default function DesktopNavbar() {
           </Link>
         ))}
       </nav>
-    </header>
+    </div>
   );
 }

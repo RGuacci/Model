@@ -30,10 +30,12 @@ export default function MobileNavbar() {
       </Link>
 
       <button
+        type="button"
         onClick={() => setIsOpen(true)}
         aria-label="Apri menu"
         aria-expanded={isOpen}
-        className="size-10 flex items-center justify-center"
+        aria-controls="mobile-navigation"
+        className="flex size-10 items-center justify-center"
       >
         <Menu size={24} />
       </button>
@@ -41,13 +43,14 @@ export default function MobileNavbar() {
       {/* Menu overlay */}
       <div
         aria-hidden={!isOpen}
-        className={`fixed inset-0 z-[100] transition-opacity duration-300 md:hidden ${
+        className={`fixed inset-0 z-[100] transition-opacity duration-300 ${
           isOpen
-            ? "opacity-100 pointer-events-auto"
-            : "opacity-0 pointer-events-none"
+            ? "pointer-events-auto opacity-100"
+            : "pointer-events-none opacity-0"
         }`}
       >
         <button
+          type="button"
           className="absolute inset-0 bg-black/40"
           onClick={() => setIsOpen(false)}
           tabIndex={isOpen ? 0 : -1}
@@ -56,16 +59,18 @@ export default function MobileNavbar() {
 
         {/* Sidebar */}
         <nav
+          id="mobile-navigation"
           className={`absolute right-0 top-0 h-full w-[85%] max-w-sm bg-ivory p-6 text-espresso transition-transform duration-300 ease-in-out ${
             isOpen ? "translate-x-0" : "translate-x-full"
           }`}
           aria-label="Navigazione principale"
           inert={!isOpen}
         >
-          <div className="flex justify-between items-center mb-12">
+          <div className="mb-12 flex items-center justify-between">
             <span className="font-display text-2xl">MODEL</span>
 
             <button
+              type="button"
               onClick={() => setIsOpen(false)}
               aria-label="Chiudi menu"
             >
@@ -74,7 +79,7 @@ export default function MobileNavbar() {
           </div>
 
           <div className="flex flex-col gap-7">
-            {navLinks.map((link, index) => (
+            {navLinks.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}

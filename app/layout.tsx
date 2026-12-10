@@ -25,9 +25,14 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${cormorant.variable} ${dmSans.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">
-        <Navbar />   
-        {children}
+      <body className={`${cormorant.variable} ${dmSans.variable}`}>
+        <div className="sticky top-0 z-50 bg-ivory">
+          <Navbar />
+        </div>
+      
+        <main className="px-6 md:px-12 lg:px-20">
+          {children}
+        </main>
       </body>
     </html>
   );
