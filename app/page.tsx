@@ -1,6 +1,7 @@
 import Hero from "@/components/home/Hero"
 import Collection from "@/components/home/Collection"
 import Atelier from "@/components/home/Atelier"
+import Exclusivity from "@/components/home/Exclusivity"
 
 export default function Home() {
   return (
@@ -8,6 +9,7 @@ export default function Home() {
       <Hero />
       <Collection />
       <Atelier />
+      <Exclusivity />
     </>
   )
 }

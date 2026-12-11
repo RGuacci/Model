@@ -10,7 +10,7 @@ export default function Atelier() {
         {/* Staff image */}
         <div className="relative aspect-4/5 overflow-hidden">
           <Image
-            src="/images/atelier/staff.png"             
+            src="/images/atelier/staff.jpg"             
             alt="Lo staff di Model Sposi"
             fill
             sizes="(max-width: 768px) 100vw, 50vw"
@@ -21,19 +21,20 @@ export default function Atelier() {
         {/* Text content */}
         <div className="max-w-xl">
           <span className="text-xs uppercase tracking-[0.3em] text-espresso/70">
-            Model Sposi · Potenza
+            Ricerca e sartorialità
           </span>
 
           <h2 className="mt-5 font-display text-4xl leading-tight text-espresso md:text-5xl">
-            L'eleganza, secondo il tuo stile.
+            La magia del sartoriale
           </h2>
 
           <p className="mt-7 text-sm leading-8 text-espresso/80 md:text-base">
-            La ricerca di collezioni raffinate incontra la cura del lavoro
-            sartoriale. Realizziamo abiti su misura e personalizziamo
-            creazioni esistenti, con attenzione a vestibilità, tessuti
-            e dettagli.
+            C'è qualcosa di speciale in un abito realizzato intorno alla persona che lo indosserà. 
+            Le nostre sarte ti seguiranno dalla scelta dei tessuti alla definizione delle linee, fino alla cura di ogni dettaglio. 
           </p>
+          <p className="mt-7 text-sm leading-8 text-espresso/80 md:text-base"> 
+            Ogni intervento nasce dall'ascolto dei desideri e delle esigenze di chi ci sceglie. Perché un abito può essere bellissimo, ma quando rispecchia davvero chi lo indossa diventa qualcosa di unico.
+           </p>
 
           <Link
             href="/atelier"
