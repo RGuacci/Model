@@ -3,6 +3,7 @@ import Collection from "@/components/home/Collection"
 import Atelier from "@/components/home/Atelier"
 import Exclusivity from "@/components/home/Exclusivity"
 import Brands from "@/components/home/Brands"
+import ContactBanner from "@/components/home/ContactBanner"
 
 export default function Home() {
   return (
@@ -12,6 +13,7 @@ export default function Home() {
       <Exclusivity />
       <Atelier />
       <Brands />
+      <ContactBanner />
       
     </>
   )

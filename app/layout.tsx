@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Cormorant_Garamond, DM_Sans } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
+import Footer from "@/components/layout/Footer";
 
 const cormorant = Cormorant_Garamond({
   variable: "--font-cormorant",
@@ -33,6 +34,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <main className="px-6 md:px-12 lg:px-20">
           {children}
         </main>
+
+        <Footer />
+        
       </body>
     </html>
   );
