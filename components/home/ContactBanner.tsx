@@ -1,13 +1,6 @@
 import { MapPin, Phone, Clock, ArrowUpRight } from "lucide-react";
 import Link from "next/link";
-
-const place = "Model Sposi, Corso Giuseppe Garibaldi 30, Potenza";
-
-const mapUrl = `https://www.google.com/maps?q=${encodeURIComponent(place)}&output=embed`;
-
-const directionsUrl = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(
-  "40.63773335573574,15.80493949381816"
-)}`;
+import AtelierMap from "@/components/shared/AtelierMap";
 
 export default function ContactBanner() {
   return (
@@ -23,11 +16,6 @@ export default function ContactBanner() {
           <h2 className="mt-4 font-display text-4xl text-espresso md:text-5xl">
             Ti aspettiamo in atelier.
           </h2>
-
-          <p className="mt-5 max-w-md text-sm leading-7 text-espresso/70 md:text-base">
-            Il nostro atelier ti aspetta a Potenza per accompagnarti
-            nella ricerca dell'abito perfetto.
-          </p>
 
           <div className="mt-10 space-y-8">
 
@@ -82,31 +70,12 @@ export default function ContactBanner() {
               </div>
             </div>
           </div>
-
-          <Link
-            href={directionsUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-10 inline-flex w-fit items-center gap-3 border-b border-espresso pb-2 text-xs uppercase tracking-[0.2em] text-espresso transition-opacity hover:opacity-60"
-          >
-            Come raggiungerci
-            <ArrowUpRight size={16} />
-          </Link>
         </div>
 
         {/* Mappa */}
-        <div className="relative min-h-87.5 overflow-hidden md:min-h-112.5">
-          <iframe
-            src={mapUrl}
-            title="Posizione di Model Sposi a Potenza"
-            width="100%"
-            height="100%"
-            loading="lazy"
-            referrerPolicy="no-referrer-when-downgrade"
-            className="absolute inset-0 h-full w-full border-0"
-          />
-        </div>
-
+    
+      <AtelierMap />
+         
       </div>
     </section>
   );
