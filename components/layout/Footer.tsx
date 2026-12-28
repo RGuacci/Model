@@ -43,15 +43,15 @@ export default function Footer() {
           </nav>
 
           <div className="flex items-center gap-5">
-            <Link href="URL_INSTAGRAM" aria-label="Instagram" target="_blank">
+            <Link href="https://www.instagram.com/modelsposi/" aria-label="Instagram" target="_blank">
               <FaInstagram size={20} />
             </Link>
           
-            <Link href="URL_FACEBOOK" aria-label="Facebook" target="_blank">
+            <Link href="https://www.facebook.com/modelsposi" aria-label="Facebook" target="_blank">
               <FaFacebookF size={20} />
             </Link>
           
-            <Link href="URL_WHATSAPP" aria-label="WhatsApp" target="_blank">
+            <Link href="https://wa.me/39097126349" aria-label="WhatsApp" target="_blank">
               <FaWhatsapp size={20} />
             </Link>
           </div>

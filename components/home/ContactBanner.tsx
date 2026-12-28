@@ -1,11 +1,13 @@
 import { MapPin, Phone, Clock, ArrowUpRight } from "lucide-react";
 import Link from "next/link";
 
-const address = "Corso Giuseppe Garibaldi, 30, 85100 Potenza, Italia";
+const place = "Model Sposi, Corso Giuseppe Garibaldi 30, Potenza";
 
-const mapUrl = `https://www.google.com/maps?q=${encodeURIComponent(address)}&output=embed`;
+const mapUrl = `https://www.google.com/maps?q=${encodeURIComponent(place)}&output=embed`;
 
-const directionsUrl = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(address)}`;
+const directionsUrl = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(
+  "40.63773335573574,15.80493949381816"
+)}`;
 
 export default function ContactBanner() {
   return (
