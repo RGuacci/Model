@@ -63,9 +63,9 @@ export default function Brands() {
     <section className="bg-ivory px-6 py-20 md:px-12 lg:px-20">
       <div className="mx-auto max-w-7xl  px-5 py-12 md:px-10 md:py-16">
         <div className="mb-12 text-center">
-          <span className="text-xs uppercase tracking-[0.3em] text-espresso/60">
-            Le firme che abbiamo scelto
-          </span>
+            {/*<span className="text-xs uppercase tracking-[0.3em] text-espresso/60">
+              Le firme che abbiamo scelto
+            </span>*/}
 
           <h2 className="mt-4 font-display text-4xl text-espresso md:text-5xl">
             I nostri brand
