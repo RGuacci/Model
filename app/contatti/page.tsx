@@ -4,7 +4,7 @@ import AtelierMap from "@/components/shared/AtelierMap";
 
 export default function ContattiPage() {
   return (
-    <main>
+    <>
       {/* Hero */}
       <ContactsHero />
       
@@ -15,6 +15,6 @@ export default function ContattiPage() {
           <AtelierMap />
         </div>
       </section>
-    </main>
+    </>
   );
 }

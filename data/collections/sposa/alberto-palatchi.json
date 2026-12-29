@@ -1,0 +1,48 @@
+{
+  "id": "alberto-palatchi",
+  "name": "Alberto Palatchi",
+  "description": "Ci sono storie che attraversano il tempo, intrecciando sogni, eleganza e tradizione. Quella di Alberto Palatchi nasce nel 1922, in un piccolo atelier nel cuore di Barcellona, e si tramanda da tre generazioni. Un’eredità fatta di passione, maestria e bellezza senza tempo, che prende vita in ogni creazione, trasformando il sogno di ogni sposa in un ricordo destinato a durare per sempre.",
+  "cover": "/images/sposa/alberto-palatchi.jpg",
+  "models": [
+    {
+      "id": "gardenia",
+      "name": "Gardenia",
+      "images": [
+        "/images/sposa/alberto-palatchi/gardenia-01.jpg",
+        "/images/sposa/alberto-palatchi/gardenia-02.jpg"
+      ]
+    },
+    {
+      "id": "ixora",
+      "name": "Ixora",
+      "images": [
+        "/images/sposa/alberto-palatchi/ixora-01.jpg",
+        "/images/sposa/alberto-palatchi/ixora-02.jpg"
+      ]
+    },
+    {
+      "id": "favia",
+      "name": "Favia",
+      "images": [
+        "/images/sposa/alberto-palatchi/favia-01.jpg",
+        "/images/sposa/alberto-palatchi/favia-02.jpg"
+      ]
+    },
+    {
+      "id": "heliconia",
+      "name": "Heliconia",
+      "images": [
+        "/images/sposa/alberto-palatchi/heliconia-01.jpg",
+        "/images/sposa/alberto-palatchi/heliconia-02.jpg"
+      ]
+    },
+    {
+      "id": "cosmos",
+      "name": "Cosmos",
+      "images": [
+        "/images/sposa/alberto-palatchi/cosmos-01.jpg",
+        "/images/sposa/alberto-palatchi/cosmos-02.jpg"
+      ]
+    }
+  ]
+}

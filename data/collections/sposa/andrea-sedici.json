@@ -1,0 +1,40 @@
+{
+  "id": "andrea-sedici",
+  "name": "Andrea Sedici",
+  "description": "L’incontro tra il giovane stilista Andrea Sedici, l’estro creativo del pittore simbolo della Belle Epoque, Giovanni Boldini, rappresentato da donne misteriose, fasciate in voluttuosi tessuti e ammiccanti décolleté, e la precedente lunga collaborazione con Re Giorgio Armani, sono i solidi pilastri sui quali questa magnifica collezione si erge, tra sete, taffetà, satin, pizzi macramè, sovrapposizioni di passamanerie, trasparenze e innovative lavorazioni sartoriali.",
+  "cover": "/images/sposa/andrea-sedici.jpg",
+  "models": [
+    {
+      "id": "antiana",
+      "name": "Antiana",
+      "images": [
+        "/images/sposa/andrea-sedici/antiana-01.jpg",
+        "/images/sposa/andrea-sedici/antiana-02.jpg"
+      ]
+    },
+    {
+      "id": "asledia",
+      "name": "Asledia",
+      "images": [
+        "/images/sposa/andrea-sedici/asledia-01.jpg",
+        "/images/sposa/andrea-sedici/asledia-02.jpg"
+      ]
+    },
+    {
+      "id": "asena",
+      "name": "Asena",
+      "images": [
+        "/images/sposa/andrea-sedici/asena-01.jpg",
+        "/images/sposa/andrea-sedici/asena-02.jpg"
+      ]
+    },
+    {
+      "id": "aydan",
+      "name": "Aydan",
+      "images": [
+        "/images/sposa/andrea-sedici/aydan-01.jpg",
+        "/images/sposa/andrea-sedici/aydan-02.jpg"
+      ]
+    }
+  ]
+}

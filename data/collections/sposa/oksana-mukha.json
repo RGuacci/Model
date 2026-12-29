@@ -1,0 +1,48 @@
+{
+  "id": "oksana-mukha",
+  "name": "Oksana Mukha",
+  "description": "OKSANA MUKHA è il primo marchio ucraino di abiti da sposa e da cerimonia che integra elementi di haute couture nelle sue collezioni. La fondatrice, la stilista ucraina Oksana Mukha, ha creato un'azienda a conduzione familiare che unisce una ricca esperienza e tecnologia a uno sguardo fresco alla moda e alle tendenze del momento. Gli abiti di OKSANA MUKHA non solo conquistano il cuore delle spose di tutto il mondo, ma sono stati scelti anche da numerose personalità influenti e famose.",
+  "cover": "/images/sposa/oksana-mukha.jpg",
+  "models": [
+    {
+      "id": "camilla",
+      "name": "Camilla",
+      "images": [
+        "/images/sposa/oksana-mukha/camilla-01.jpg",
+        "/images/sposa/oksana-mukha/camilla-02.jpg"
+      ]
+    },
+    {
+      "id": "nelly",
+      "name": "Nelly",
+      "images": [
+        "/images/sposa/oksana-mukha/nelly-01.jpg",
+        "/images/sposa/oksana-mukha/nelly-02.jpg"
+      ]
+    },
+    {
+      "id": "sisley",
+      "name": "Sisley",
+      "images": [
+        "/images/sposa/oksana-mukha/sisley-01.jpg",
+        "/images/sposa/oksana-mukha/sisley-02.jpg"
+      ]
+    },
+    {
+      "id": "britney",
+      "name": "Britney",
+      "images": [
+        "/images/sposa/oksana-mukha/britney-01.jpg",
+        "/images/sposa/oksana-mukha/britney-02.jpg"
+      ]
+    },
+    {
+      "id": "heidi",
+      "name": "Heidi",
+      "images": [
+        "/images/sposa/oksana-mukha/heidi-01.jpg",
+        "/images/sposa/oksana-mukha/heidi-02.jpg"
+      ]
+    }
+  ]
+}

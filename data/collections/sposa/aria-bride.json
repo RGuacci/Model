@@ -1,0 +1,48 @@
+{
+  "id": "aria-bride",
+  "name": "Aria Bride",
+  "description": "Fin dalla sua fondazione, ARIA ha già creato una varietà di stili esteticamente raffinati e ha aiutato migliaia di spose locali e internazionali a trovare l'abito dei loro sogni: quello che ameranno oggi, nel loro grande giorno e tra 30 anni, quando guarderanno le foto delle loro nozze. La stilista del marchio, Lilia, ha coltivato la sua passione per la bellezza per tutta la sua carriera.",
+  "cover": "/images/sposa/aria-bride.jpg",
+  "models": [
+    {
+      "id": "fortuna",
+      "name": "Fortuna",
+      "images": [
+        "/images/sposa/aria-bride/fortuna-01.jpg",
+        "/images/sposa/aria-bride/fortuna-02.jpg"
+      ]
+    },
+    {
+      "id": "serafina",
+      "name": "Serafina",
+      "images": [
+        "/images/sposa/aria-bride/serafina-01.jpg",
+        "/images/sposa/aria-bride/serafina-02.jpg"
+      ]
+    },
+    {
+      "id": "winona",
+      "name": "Winona",
+      "images": [
+        "/images/sposa/aria-bride/winona-01.jpg",
+        "/images/sposa/aria-bride/winona-02.jpg"
+      ]
+    },
+    {
+      "id": "cordelia",
+      "name": "Cordelia",
+      "images": [
+        "/images/sposa/aria-bride/cordelia-01.jpg",
+        "/images/sposa/aria-bride/cordelia-02.jpg"
+      ]
+    },
+    {
+      "id": "sahara",
+      "name": "Sahara",
+      "images": [
+        "/images/sposa/aria-bride/sahara-01.jpg",
+        "/images/sposa/aria-bride/sahara-02.jpg"
+      ]
+    }
+  ]
+}

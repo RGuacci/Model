@@ -1,0 +1,56 @@
+{
+  "id": "wona",
+  "name": "Wonà",
+  "description": "Tocco personale e impegno nel realizzare lo stile e la visione unici di ogni cliente. Immergetevi in ​​un mondo di design unici che daranno vita ai vostri sogni di nozze WONA.",
+  "cover": "/images/sposa/wona.jpg",
+  "models": [
+    {
+      "id": "novella",
+      "name": "Novella",
+      "images": [
+        "/images/sposa/wona/novella-01.jpg",
+        "/images/sposa/wona/novella-02.jpg"
+      ]
+    },
+    {
+      "id": "wonder",
+      "name": "Wonder",
+      "images": [
+        "/images/sposa/wona/wonder-01.jpg",
+        "/images/sposa/wona/wonder-02.jpg"
+      ]
+    },
+    {
+      "id": "artemis",
+      "name": "Artemis",
+      "images": [
+        "/images/sposa/wona/artemis-01.jpg",
+        "/images/sposa/wona/artemis-02.jpg"
+      ]
+    },
+    {
+      "id": "kea",
+      "name": "Kea",
+      "images": [
+        "/images/sposa/wona/kea-01.jpg",
+        "/images/sposa/wona/kea-02.jpg"
+      ]
+    },
+    {
+      "id": "rios",
+      "name": "Rios",
+      "images": [
+        "/images/sposa/wona/rios-01.jpg",
+        "/images/sposa/wona/rios-02.jpg"
+      ]
+    },
+    {
+      "id": "pompei",
+      "name": "Pompei",
+      "images": [
+        "/images/sposa/wona/pompei-01.jpg",
+        "/images/sposa/wona/pompei-02.jpg"
+      ]
+    }
+  ]
+}

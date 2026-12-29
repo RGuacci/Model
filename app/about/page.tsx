@@ -6,11 +6,11 @@ import AboutWedding from "@/components/about/AboutWedding";
 
 export default function AboutPage() {
   return (
-    <main>
+    <>
       <AboutHero />
       <AboutStory />
       <Brands />
       <AboutWedding />
-    </main>
+    </>
   );
 }

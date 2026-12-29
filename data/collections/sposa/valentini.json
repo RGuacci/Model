@@ -1,0 +1,16 @@
+{
+  "id": "valentini",
+  "name": "Valentini",
+  "description": "Dal 1966, Valentini crea abiti che vestono i sogni. Una lunga tradizione che si tramanda nel tempo, nata dall’amore profondo per le donne e pensata per accompagnarle nel giorno più intenso della loro vita.",
+  "cover": "/images/sposa/valentini.jpg",
+  "models": [
+    {
+      "id": "idea",
+      "name": "Idea",
+      "images": [
+        "/images/sposa/valentini/idea-01.jpg",
+        "/images/sposa/valentini/idea-02.jpg"
+      ]
+    }
+  ]
+}

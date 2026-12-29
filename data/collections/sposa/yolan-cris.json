@@ -1,0 +1,32 @@
+{
+  "id": "yolan-cris",
+  "name": "Yolan Cris",
+  "description": "Yolancris è un marchio spagnolo specializzato nella progettazione artigianale e nella realizzazione di abiti da sera e da sposa. Nel 2005, le sorelle Yolanda (1978) e Cristina Pérez (1979) fondarono Yolancris, un passo avanti rispetto all'azienda di famiglia specializzata nella produzione di abiti da sposa che la madre, una donna pioniera, visionaria e imprenditrice, aveva fondato nel 1985.",
+  "cover": "/images/sposa/yolan-cris.jpg",
+  "models": [
+    {
+      "id": "jacobella",
+      "name": "Jacobella",
+      "images": [
+        "/images/sposa/yolan-cris/jacobella-01.jpg",
+        "/images/sposa/yolan-cris/jacobella-02.jpg"
+      ]
+    },
+    {
+      "id": "marsala",
+      "name": "Marsala",
+      "images": [
+        "/images/sposa/yolan-cris/marsala-01.jpg",
+        "/images/sposa/yolan-cris/marsala-02.jpg"
+      ]
+    },
+    {
+      "id": "lionetta",
+      "name": "Lionetta",
+      "images": [
+        "/images/sposa/yolan-cris/lionetta-01.jpg",
+        "/images/sposa/yolan-cris/lionetta-02.jpg"
+      ]
+    }
+  ]
+}

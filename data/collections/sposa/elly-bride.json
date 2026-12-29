@@ -1,0 +1,88 @@
+{
+  "id": "elly-bride",
+  "name": "Elly Bride",
+  "description": "Il segreto della richiesta del marchio Elly è la sua unicità. Unica designer del marchio, Elena, fin dall'infanzia era convinta che la sua vocazione fosse la moda. Si ispirava al mondo splendido e misterioso delle immagini del matrimonio.",
+  "cover": "/images/sposa/elly-bride.jpg",
+  "models": [
+    {
+      "id": "nana",
+      "name": "Nana",
+      "images": [
+        "/images/sposa/elly-bride/nana-01.jpg",
+        "/images/sposa/elly-bride/nana-02.jpg"
+      ]
+    },
+    {
+      "id": "ika",
+      "name": "Ika",
+      "images": [
+        "/images/sposa/elly-bride/ika-01.jpg",
+        "/images/sposa/elly-bride/ika-02.jpg"
+      ]
+    },
+    {
+      "id": "moreina",
+      "name": "Moreina",
+      "images": [
+        "/images/sposa/elly-bride/moreina-01.jpg",
+        "/images/sposa/elly-bride/moreina-02.jpg"
+      ]
+    },
+    {
+      "id": "sia",
+      "name": "Sia",
+      "images": [
+        "/images/sposa/elly-bride/sia-01.jpg",
+        "/images/sposa/elly-bride/sia-02.jpg"
+      ]
+    },
+    {
+      "id": "solivelle",
+      "name": "Solivelle",
+      "images": [
+        "/images/sposa/elly-bride/solivelle-01.jpg",
+        "/images/sposa/elly-bride/solivelle-02.jpg"
+      ]
+    },
+    {
+      "id": "lotti",
+      "name": "Lotti",
+      "images": [
+        "/images/sposa/elly-bride/lotti-01.jpg",
+        "/images/sposa/elly-bride/lotti-02.jpg"
+      ]
+    },
+    {
+      "id": "evelisa",
+      "name": "Evelisa",
+      "images": [
+        "/images/sposa/elly-bride/evelisa-01.jpg",
+        "/images/sposa/elly-bride/evelisa-02.jpg"
+      ]
+    },
+    {
+      "id": "farida",
+      "name": "Farida",
+      "images": [
+        "/images/sposa/elly-bride/farida-01.jpg",
+        "/images/sposa/elly-bride/farida-02.jpg"
+      ]
+    },
+    {
+      "id": "bianca",
+      "name": "Bianca",
+      "images": [
+        "/images/sposa/elly-bride/bianca-01.jpg",
+        "/images/sposa/elly-bride/bianca-02.jpg"
+      ]
+    },
+    {
+      "id": "jasmine",
+      "name": "Jasmine",
+      "images": [
+        "/images/sposa/elly-bride/jasmine-01.jpg",
+        "/images/sposa/elly-bride/jasmine-02.jpg"
+      ]
+    }
+  ]
+}
