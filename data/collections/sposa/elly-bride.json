@@ -5,83 +5,43 @@
   "cover": "/images/sposa/elly-bride.jpg",
   "models": [
     {
-      "id": "nana",
-      "name": "Nana",
+      "id": "lara",
+      "name": "Lara",
       "images": [
-        "/images/sposa/elly-bride/nana-01.jpg",
-        "/images/sposa/elly-bride/nana-02.jpg"
+        "/images/sposa/elly-bride/lara-01.jpg",
+        "/images/sposa/elly-bride/lara-02.jpg"
       ]
     },
     {
-      "id": "ika",
-      "name": "Ika",
+      "id": "vina",
+      "name": "Vina",
       "images": [
-        "/images/sposa/elly-bride/ika-01.jpg",
-        "/images/sposa/elly-bride/ika-02.jpg"
+        "/images/sposa/elly-bride/vina-01.jpg",
+        "/images/sposa/elly-bride/vina-02.jpg"
       ]
     },
     {
-      "id": "moreina",
-      "name": "Moreina",
+      "id": "asia",
+      "name": "Asia",
       "images": [
-        "/images/sposa/elly-bride/moreina-01.jpg",
-        "/images/sposa/elly-bride/moreina-02.jpg"
+        "/images/sposa/elly-bride/asia-01.jpg",
+        "/images/sposa/elly-bride/asia-02.jpg"
       ]
     },
     {
-      "id": "sia",
-      "name": "Sia",
+      "id": "alia",
+      "name": "Alia",
       "images": [
-        "/images/sposa/elly-bride/sia-01.jpg",
-        "/images/sposa/elly-bride/sia-02.jpg"
+        "/images/sposa/elly-bride/alia-01.jpg",
+        "/images/sposa/elly-bride/alia-02.jpg"
       ]
     },
     {
-      "id": "solivelle",
-      "name": "Solivelle",
+      "id": "victoria",
+      "name": "Victoria",
       "images": [
-        "/images/sposa/elly-bride/solivelle-01.jpg",
-        "/images/sposa/elly-bride/solivelle-02.jpg"
-      ]
-    },
-    {
-      "id": "lotti",
-      "name": "Lotti",
-      "images": [
-        "/images/sposa/elly-bride/lotti-01.jpg",
-        "/images/sposa/elly-bride/lotti-02.jpg"
-      ]
-    },
-    {
-      "id": "evelisa",
-      "name": "Evelisa",
-      "images": [
-        "/images/sposa/elly-bride/evelisa-01.jpg",
-        "/images/sposa/elly-bride/evelisa-02.jpg"
-      ]
-    },
-    {
-      "id": "farida",
-      "name": "Farida",
-      "images": [
-        "/images/sposa/elly-bride/farida-01.jpg",
-        "/images/sposa/elly-bride/farida-02.jpg"
-      ]
-    },
-    {
-      "id": "bianca",
-      "name": "Bianca",
-      "images": [
-        "/images/sposa/elly-bride/bianca-01.jpg",
-        "/images/sposa/elly-bride/bianca-02.jpg"
-      ]
-    },
-    {
-      "id": "jasmine",
-      "name": "Jasmine",
-      "images": [
-        "/images/sposa/elly-bride/jasmine-01.jpg",
-        "/images/sposa/elly-bride/jasmine-02.jpg"
+        "/images/sposa/elly-bride/victoria-01.jpg",
+        "/images/sposa/elly-bride/victoria-02.jpg"
       ]
     }
   ]

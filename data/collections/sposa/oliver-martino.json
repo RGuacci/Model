@@ -5,75 +5,43 @@
   "cover": "/images/sposa/oliver-martino.jpg",
   "models": [
     {
-      "id": "agnesa",
-      "name": "Agnesa",
+      "id": "yusia",
+      "name": "Yusia",
       "images": [
-        "/images/sposa/oliver-martino/agnesa-01.jpg",
-        "/images/sposa/oliver-martino/agnesa-02.jpg"
+        "/images/sposa/oliver-martino/yusia-01.jpg",
+        "/images/sposa/oliver-martino/yusia-02.jpg"
       ]
     },
     {
-      "id": "emina",
-      "name": "Emina",
+      "id": "sofia",
+      "name": "Sofia",
       "images": [
-        "/images/sposa/oliver-martino/emina-01.jpg",
-        "/images/sposa/oliver-martino/emina-02.jpg"
+        "/images/sposa/oliver-martino/sofia-01.jpg",
+        "/images/sposa/oliver-martino/sofia-02.jpg"
       ]
     },
     {
-      "id": "asti",
-      "name": "Asti",
+      "id": "harmony",
+      "name": "Harmony",
       "images": [
-        "/images/sposa/oliver-martino/asti-01.jpg",
-        "/images/sposa/oliver-martino/asti-02.jpg"
+        "/images/sposa/oliver-martino/harmony-01.jpg",
+        "/images/sposa/oliver-martino/harmony-02.jpg"
       ]
     },
     {
-      "id": "menta",
-      "name": "Menta",
+      "id": "brooklyn",
+      "name": "Brooklyn",
       "images": [
-        "/images/sposa/oliver-martino/menta-01.jpg",
-        "/images/sposa/oliver-martino/menta-02.jpg"
+        "/images/sposa/oliver-martino/brooklyn-01.jpg",
+        "/images/sposa/oliver-martino/brooklyn-02.jpg"
       ]
     },
     {
-      "id": "micaela",
-      "name": "Micaela",
+      "id": "nerissa",
+      "name": "Nerissa",
       "images": [
-        "/images/sposa/oliver-martino/micaela-01.jpg",
-        "/images/sposa/oliver-martino/micaela-02.jpg"
-      ]
-    },
-    {
-      "id": "toria",
-      "name": "Toria",
-      "images": [
-        "/images/sposa/oliver-martino/toria-01.jpg",
-        "/images/sposa/oliver-martino/toria-02.jpg"
-      ]
-    },
-    {
-      "id": "sophia",
-      "name": "Sophia",
-      "images": [
-        "/images/sposa/oliver-martino/sophia-01.jpg",
-        "/images/sposa/oliver-martino/sophia-02.jpg"
-      ]
-    },
-    {
-      "id": "lisandra",
-      "name": "Lisandra",
-      "images": [
-        "/images/sposa/oliver-martino/lisandra-01.jpg",
-        "/images/sposa/oliver-martino/lisandra-02.jpg"
-      ]
-    },
-    {
-      "id": "jenny",
-      "name": "Jenny",
-      "images": [
-        "/images/sposa/oliver-martino/jenny-01.jpg",
-        "/images/sposa/oliver-martino/jenny-02.jpg"
+        "/images/sposa/oliver-martino/nerissa-01.jpg",
+        "/images/sposa/oliver-martino/nerissa-02.jpg"
       ]
     }
   ]

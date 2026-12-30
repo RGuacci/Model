@@ -5,27 +5,27 @@
   "cover": "/images/sposa/enzoani.jpg",
   "models": [
     {
-      "id": "vail",
-      "name": "Vail",
+      "id": "willow",
+      "name": "Willow",
       "images": [
-        "/images/sposa/enzoani/vail-01.jpg",
-        "/images/sposa/enzoani/vail-02.jpg"
+        "/images/sposa/enzoani/willow-01.jpg",
+        "/images/sposa/enzoani/willow-02.jpg"
       ]
     },
     {
-      "id": "veda",
-      "name": "Veda",
+      "id": "fenora",
+      "name": "Fenora",
       "images": [
-        "/images/sposa/enzoani/veda-01.jpg",
-        "/images/sposa/enzoani/veda-02.jpg"
+        "/images/sposa/enzoani/fenora-01.jpg",
+        "/images/sposa/enzoani/fenora-02.jpg"
       ]
     },
     {
-      "id": "vienna",
-      "name": "Vienna",
+      "id": "umani",
+      "name": "Umani",
       "images": [
-        "/images/sposa/enzoani/vienna-01.jpg",
-        "/images/sposa/enzoani/vienna-02.jpg"
+        "/images/sposa/enzoani/umani-01.jpg",
+        "/images/sposa/enzoani/umani-02.jpg"
       ]
     },
     {
@@ -37,19 +37,11 @@
       ]
     },
     {
-      "id": "eira",
-      "name": "Eira",
+      "id": "vienna",
+      "name": "Vienna",
       "images": [
-        "/images/sposa/enzoani/eira-01.jpg",
-        "/images/sposa/enzoani/eira-02.jpg"
-      ]
-    },
-    {
-      "id": "elsa",
-      "name": "Elsa",
-      "images": [
-        "/images/sposa/enzoani/elsa-01.jpg",
-        "/images/sposa/enzoani/elsa-02.jpg"
+        "/images/sposa/enzoani/vienna-01.jpg",
+        "/images/sposa/enzoani/vienna-02.jpg"
       ]
     }
   ]

@@ -5,7 +5,7 @@ const navLinks = [
   { label: "Home", href: "/" },
   { label: "Sposa", href: "/sposa" },
   { label: "Sposo", href: "/sposo" },
-  { label: "Atelier", href: "/atelier" },
+  { label: "Atelier", href: "/about" },
   { label: "Contatti", href: "/contatti" },
 ];
 
