@@ -11,7 +11,7 @@ export default function AboutHero() {
         fill
         preload
         sizes="100vw"
-        className="object-cover"
+        className="object-cover object-[center_35%]"
       />
 
       {/* Overlay */}

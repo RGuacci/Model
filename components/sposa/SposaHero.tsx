@@ -1,6 +1,6 @@
 export default function SposaHero() {
   return (
-    <section className="flex min-h-[55svh] items-center justify-center bg-ivory px-6 py-20 text-center">
+    <section className="flex min-h-[35svh] items-center justify-center bg-ivory px-6 pt-5 text-center">
       <div className="max-w-3xl">
         <span className="text-xs uppercase tracking-[0.3em] text-espresso/70">
           MODEL SPOSI · COLLEZIONE SPOSA

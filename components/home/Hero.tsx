@@ -21,14 +21,14 @@ export default function Hero() {
       {/* Content */}
       <div className="relative z-10 mx-auto max-w-3xl px-6 text-center text-white">
         <h1 className="font-display text-5xl md:text-7xl">
-          Eleganza di un momento unico.
+          Il tuo giorno, la tua storia.
         </h1>
 
         <Link
-          href="/sposa"
+          href="/about"
           className="mt-10 inline-block border border-white px-8 py-4 text-xs tracking-[0.2em] uppercase transition-colors hover:bg-white hover:text-espresso"
         >
-          Scopri le collezioni
+          Scopri Model Sposi
         </Link>
       </div>
 
